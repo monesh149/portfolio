@@ -134,6 +134,12 @@ body {
     font-size: 0.95rem;
 }
 
+.card .tech {
+    margin-top: 12px;
+    font-weight: 600;
+    color: #0077ff;
+}
+
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 20px rgba(0,0,0,0.08);

@@ -5,6 +5,7 @@
 const texts = [
     "Full Stack Developer",
     "Web Developer",
+    "React & Node.js Developer",
 ];
 
 let textIndex = 0;
